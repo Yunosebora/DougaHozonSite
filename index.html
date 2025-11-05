@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>My Video Library 🎥</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🎬 My Video Library</h1>
+    <button id="login-btn">Googleでログイン</button>
+    <button id="logout-btn" class="hidden">ログアウト</button>
+  </header>
+
+  <main>
+    <section id="video-input" class="hidden">
+      <h2>➕ 新しい動画を追加</h2>
+      <input type="text" id="video-url" placeholder="YouTubeのURL">
+      <input type="text" id="video-tags" placeholder="タグ（例：🎮ゲーム, 💬雑談）">
+      <button id="add-video-btn">追加</button>
+    </section>
+
+    <section id="tag-filter"></section>
+
+    <section id="video-list" class="grid"></section>
+
+    <section id="guest-message">
+      <p>👋 ログインすると、あなた専用の動画コレクションを作れます！</p>
+    </section>
+  </main>
+</body>
+</html>
